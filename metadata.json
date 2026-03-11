@@ -1,0 +1,5 @@
+{
+  "name": "PolySched AI",
+  "description": "Automated timetable generation system for MSBTE Polytechnic institutes using Phase-Shift algorithms and Gemini AI for optimization.",
+  "requestFramePermissions": []
+}
